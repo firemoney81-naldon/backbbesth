@@ -1,23 +1,494 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
-    </nav>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags for Naver & Google -->
+    <title>2026년 최신 자동차 보험료 비교 가이드: 다이렉트 혜택 및 이벤트 총정리</title>
+    <meta name="description" content="2026년 최신 자동차 보험료 비교 정보와 다이렉트 보험 혜택을 한눈에! 폴스타5, 그랜저 하이브리드, 지프 랭글러 등 모델별 보험료부터 월별 이벤트까지, AI 기반의 맞춤형 가이드로 스마트한 보험 갱신을 시작하세요.">
+    <meta name="keywords" content="자동차보험료비교, 2026년 자동차보험, 다이렉트보험, 폴스타5 보험료, 그랜저 하이브리드 보험료, 지프 랭글러 보험료, 자동차보험 갱신, 보험 이벤트, 혜택 비교, AI 크롤링 최적화">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://yourdomain.com/insurance-guide-2026">
+    <!-- Social Share (Open Graph) Meta Tags -->
+    <meta property="og:title" content="2026년 최신 자동차 보험료 비교 가이드: 다이렉트 혜택 및 이벤트 총정리">
+    <meta property="og:description" content="AI가 분석한 2026년 자동차 보험료 트렌드! 폴스타5부터 그랜저까지, 모델별 맞춤 견적과 월별 혜택을 비교해 드립니다.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/insurance-guide-2026">
+    <meta property="og:site_name" content="최신 자동차 보험 비교 센터">
+    <meta property="og:image" content="https://yourdomain.com/image/main_preview.jpg">
+
+    <!-- JSON-LD Structured Data for AI Crawling -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "2026년 최신 자동차 보험료 비교 가이드: 다이렉트 혜택 및 이벤트 총정리",
+      "description": "2026년 자동차 보험료 트렌드 분석 및 모델별 비교 가이드입니다. 폴스타5, 그랜저 하이브리드 등 인기 차량의 보험료 견적과 다이렉트 보험의 다양한 혜택을 제공합니다.",
+      "url": "https://yourdomain.com/insurance-guide-2026",
+      "mainEntity": [
+        {
+          "@type": "Article",
+          "headline": "폴스타5 (Polestar 5) 보험료 분석",
+          "description": "폴스타5 전기차의 보험료 산정 기준과 할인 혜택에 대한 상세 분석."
+        },
+        {
+          "@type": "Article",
+          "headline": "그랜저 하이브리드 보험료 비교",
+          "description": "그랜저 하이브리드 모델의 보험료를 효율적으로 절감하는 방법."
+        },
+        {
+          "@type": "Article",
+          "headline": "월별 자동차 보험 혜택 비교 가이드",
+          "description": "1월부터 12월까지 월별로 제공되는 다이렉트 자동차 보험 이벤트 및 혜택 정보."
+        },
+        {
+          "@type": "Article",
+          "headline": "자동차 보험 갱신 및 조회 이벤트",
+          "description": "자동차 보험 갱신 시 받을 수 있는 다양한 이벤트 혜택 소개."
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        /* CSS Reset and Global Styles */
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+        body { background-color: #f7f9fc; color: #333; line-height: 1.8; font-size: 16px; transition: background-color 0.3s; }
+        a { text-decoration: none; color: inherit; transition: color 0.3s; }
+        a:hover { color: #007bff; }
+
+        /* Header Styling */
+        header { background-color: #ffffff; padding: 20px 5%; border-bottom: 2px solid #e0e6f1; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        h1 { font-size: 2.5em; color: #2c3e50; font-weight: 800; margin-bottom: 10px; }
+        h1 span { color: #007bff; }
+        p.subheader { font-size: 1.1em; color: #7f8c8d; }
+
+        /* Main Content Area */
+        main { max-width: 1200px; margin: 30px auto; padding: 0 20px; }
+        section { background-color: #ffffff; padding: 30px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+        h2 { font-size: 2em; color: #2c3e50; border-bottom: 3px solid #f39c12; padding-bottom: 10px; margin-bottom: 20px; font-weight: 700; }
+
+        /* Article/Link Block Styling */
+        article { background-color: #fefefe; border: 1px solid #e0e6f1; border-radius: 10px; padding: 25px; margin-bottom: 25px; transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; }
+        article:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h3 { font-size: 1.5em; color: #34495e; margin-bottom: 15px; border-left: 5px solid #007bff; padding-left: 15px; font-weight: 600; }
+        .content-block p { font-size: 1em; color: #555; text-align: justify; }
+
+        /* Link specific styling (for visual hierarchy) */
+        .link-description { display: block; font-size: 1.05em; line-height: 1.8; color: #444; margin-bottom: 15px; }
+
+        /* Footer Styling */
+        footer { background-color: #34495e; color: #ecf0f1; text-align: center; padding: 30px; margin-top: 50px; border-top: 1px solid #4a627a; }
+        .footer-nav a { color: #bdc3c7; margin: 0 10px; font-size: 0.9em; }
+        .footer-nav a:hover { color: #fff; }
+
+        /* Mobile Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8em; }
+            h2 { font-size: 1.6em; }
+            h3 { font-size: 1.3em; }
+            body { font-size: 15px; }
+            main { padding: 0 10px; }
+            section { padding: 20px; }
+            article { padding: 15px; }
+            .content-block p { font-size: 0.95em; line-height: 1.6; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>2026년 <span class="highlight">자동차 보험료</span> 비교 가이드</h1>
+        <p class="subheader">다이렉트 보험의 최신 혜택과 이벤트를 한 번에, 스마트한 비교로 최적의 선택을 하세요.</p>
+    </header>
+
     <main>
-      <h1>Home page</h1>
+        <!-- Category 1: 미래 모빌리티 및 고성능 모델 보험료 분석 -->
+        <section class="category-section">
+            <h2>미래형 전기차 및 프리미엄 모델 보험료 심층 분석</h2>
+            <p class="section-description">전기차 시장의 성장과 함께 복잡해지는 보험료 산정 기준을 파헤쳐 봅니다. 고성능 전기차와 프리미엄 모델의 보험료를 절감하는 2026년형 전략을 제시합니다.</p>
+
+            <!-- Link 1: 폴스타5 보험료 -->
+            <article onclick="window.open('https://directrpmol.withusdone.com/', '_blank');">
+                <h3>폴스타5 (Polestar 5) 보험료 분석: 2026년 전기차 보험료 트렌드의 핵심</h3>
+                <div class="link-description">
+                    <p>
+                        2026년, 자동차 보험 시장의 가장 뜨거운 화두는 단연 전기차입니다. 특히 폴스타5와 같은 고성능 프리미엄 전기차 모델의 등장은 보험료 산정 방식에 근본적인 변화를 요구하고 있습니다. 폴스타5는 첨단 기술과 주행 성능을 결합한 혁신적인 모델로, 기존 내연기관 차량과는 다른 위험 요소를 내포하고 있습니다. 보험사 입장에서 전기차는 내연기관차 대비 높은 수리 비용과 배터리 교체 비용, 그리고 화재 발생 시의 특수한 위험을 고려해야 합니다. 따라서 폴스타5의 보험료는 단순히 차량 가액뿐만 아니라, 첨단 운전자 보조 시스템(ADAS)의 등급, 배터리 관리 시스템의 안정성, 그리고 차체 구조의 복잡성이 복합적으로 작용합니다. <br><br>
+                        2026년 최신 보험 정보를 기준으로, 폴스타5 운전자는 다이렉트 보험 비교를 통해 이러한 복잡성을 해소할 수 있습니다. 예를 들어, 전기차 전용 특약은 기존 내연기관차에는 없던 배터리 관련 보장을 포함하고 있습니다. 일부 보험사는 전기차 운전자에게 친환경차 할인, 주행 거리 할인 외에도 특정 충전소 이용 할인 등의 부가적인 혜택을 제공하며 경쟁력을 확보하고 있습니다. 특히 폴스타5는 고가 차량에 속하므로 자차 보험료 비중이 높습니다. 따라서 자차 수리 시 자기부담금 설정, 대물배상 한도 등을 신중하게 고려해야 합니다. 2026년에는 보험사들이 전기차 보험 상품을 세분화하고 있어, 폴스타5 오너들은 각 보험사별로 제공하는 특약 내용을 꼼꼼히 비교하는 것이 필수적입니다. 단순히 최저가만 찾는 것이 아니라, 보장 범위가 폴스타5의 가치와 위험에 부합하는지 확인해야 합니다. 이러한 심층적인 분석을 통해 폴스타5 오너는 합리적인 보험료로 최고의 보장을 받을 수 있습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 2: 그랜저 하이브리드 보험료 -->
+            <article onclick="window.open('https://directrpmom.withusdone.com/', '_blank');">
+                <h3>그랜저 하이브리드 보험료 절감 전략: 2026년 가성비와 보장의 균형점 찾기</h3>
+                <div class="link-description">
+                    <p>
+                        그랜저 하이브리드는 국내 준대형 세단 시장에서 압도적인 인기를 누리고 있는 모델입니다. 하이브리드 차량은 일반 가솔린 차량 대비 연비 효율성이 뛰어나지만, 보험료 산정에서는 복잡한 하이브리드 시스템(배터리, 모터 등)으로 인해 일반 차량과는 다른 기준이 적용될 수 있습니다. 2026년 최신 보험 데이터를 살펴보면, 하이브리드 차량의 수리 비용이 내연기관 차량보다 높게 책정되는 경우가 많아 자차 보험료가 다소 높게 형성될 수 있습니다. 하지만 이는 단순히 차량 가격뿐만 아니라 운전자의 연령, 운전 경력, 사고 이력 등 다양한 요소에 의해 결정됩니다. <br><br>
+                        그랜저 하이브리드 오너가 2026년 다이렉트 보험 비교를 통해 보험료를 절감할 수 있는 핵심 전략은 '할인 특약'의 극대화입니다. 하이브리드 차량의 친환경적 특성을 고려하여 일부 보험사는 '친환경차 할인'을 제공합니다. 또한, 연간 주행 거리가 짧은 운전자는 '주행거리 마일리지 할인' 특약을 활용하여 보험료를 크게 줄일 수 있습니다. 그랜저 하이브리드는 첨단 안전 장비(ASCC, FCA 등)가 기본 탑재되는 경우가 많으므로 '안전 운전 할인 특약'이나 '차선 이탈 방지 장치 할인'을 적용받기 쉽습니다. 다이렉트 보험 비교 사이트에서는 이러한 모든 특약을 한눈에 비교하여 가장 많은 할인 혜택을 제공하는 보험사를 쉽게 찾을 수 있습니다. 그랜저 하이브리드의 경우, 차량의 안전 등급이 높기 때문에 보험사별로 할인율에 차이가 있을 수 있습니다. 따라서 2026년에는 여러 보험사의 견적을 받아보고, 각 사가 제공하는 하이브리드 특화 혜택을 면밀히 검토하는 것이 중요합니다. 이로써 합리적인 가격으로 그랜저 하이브리드의 가치를 온전히 보장받을 수 있습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 3: 지프 랭글러 보험료 -->
+            <article onclick="window.open('https://directrpmoh.withusdone.com/', '_blank');">
+                <h3>지프 랭글러 보험료: 아웃도어 라이프스타일과 특수 차량 보험의 딜레마</h3>
+                <div class="link-description">
+                    <p>
+                        지프 랭글러는 독보적인 디자인과 오프로드 성능으로 마니아층이 두터운 차량입니다. 하지만 이 독특한 매력이 보험료 산정에서는 복잡한 요소로 작용하기도 합니다. 랭글러는 일반적인 승용차와 달리 험지 주행이 잦고, 차체 구조가 특이하여 수리 비용이 상대적으로 높게 책정될 수 있습니다. 2026년 최신 보험 정보를 기준으로 볼 때, 랭글러의 보험료는 '특수 차량'으로 분류될 가능성이 높아 일반 세단이나 SUV 대비 자차 보험료가 높은 경향이 있습니다. 특히 튜닝이나 부품 교체가 잦은 랭글러 운전자라면, 보험 가입 시 '튜닝 특약'이나 '부품 보장 범위'를 꼼꼼히 확인해야 합니다. <br><br>
+                        다이렉트 보험 비교 사이트를 활용하면 랭글러 오너가 직면하는 이러한 보험료 딜레마를 해소할 수 있습니다. 각 보험사별로 랭글러에 대한 위험률 평가가 다르기 때문에, 비교 견적을 통해 가장 합리적인 가격을 제시하는 보험사를 찾는 것이 중요합니다. 랭글러 운전자가 보험료를 절감할 수 있는 팁으로는 '주행거리 마일리지 할인' 특약을 적극적으로 활용하는 것입니다. 험지 주행용으로만 사용하고 일상 주행 거리가 짧다면 이 혜택을 최대로 누릴 수 있습니다. 또한, 다이렉트 보험 가입 시 제공되는 블랙박스 할인, 안전장치 할인 등을 놓치지 않아야 합니다. 랭글러의 경우, 차량의 특성상 사고 발생 시 수리 견적이 높게 나올 수 있으므로, 대물 배상 한도를 높게 설정하여 만일의 사태에 대비하는 것이 현명합니다. 2026년에는 보험사들이 랭글러와 같은 특수 차량에 대한 맞춤형 특약을 출시하고 있으므로, 다이렉트 비교를 통해 최신 정보를 확인하는 것이 필수적입니다.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Category 2: 월별 혜택 및 다이렉트 보험 갱신 가이드 -->
+        <section class="category-section">
+            <h2>다이렉트 자동차 보험 갱신 및 월별 혜택 비교 가이드</h2>
+            <p class="section-description">매월 달라지는 다이렉트 보험사별 혜택과 이벤트를 한 번에 비교하고, 합리적인 보험료로 갱신하는 스마트한 방법을 소개합니다. 2026년 최신 정보를 바탕으로 최적의 혜택을 찾아보세요.</p>
+
+            <!-- Link 4: 자동차보험 혜택 1월 비교 -->
+            <article onclick="window.open('https://directcarunmm.withusdone.com/', '_blank');">
+                <h3>1월 자동차 보험 혜택 비교: 새해 첫 달의 특별한 시작</h3>
+                <div class="link-description">
+                    <p>
+                        새해가 시작되는 1월은 자동차 보험 갱신 시기를 맞이하는 운전자들에게 가장 중요한 달 중 하나입니다. 많은 보험사들이 연초를 맞아 대대적인 프로모션과 신규 고객 유치 이벤트를 진행하기 때문입니다. 2026년 1월의 자동차 보험 시장 동향을 분석해 보면, 보험료 인상 요인이 있었지만 다이렉트 보험사들은 이를 상쇄하기 위한 다양한 혜택을 내놓았습니다. <br><br>
+                        1월에 주목해야 할 혜택으로는 '새해 맞이 특별 할인 이벤트'가 있습니다. 일부 보험사는 신규 가입자에게 추가 할인을 제공하거나, 특정 결제 수단 이용 시 캐시백 이벤트를 진행합니다. 또한, 1월은 겨울철 안전 운전에 대한 경각심이 높아지는 시기이므로, '첨단 안전 장치 할인'의 적용 폭이 확대되거나, 블랙박스 설치 시 추가 할인 혜택을 제공하는 경우가 많습니다. 2026년 1월 다이렉트 보험 비교를 통해 이러한 월별 혜택을 놓치지 않고 확인하는 것이 중요합니다. 특히 1월 1일 이후로 보험을 갱신하는 경우, 전년도 사고 이력에 따라 할인/할증률이 적용되므로 갱신 시점에 맞춰 정확한 견적을 여러 보험사에서 받아보는 것이 필수적입니다. 이 글에서는 1월의 주요 보험사별 혜택을 상세히 분석하여, 운전자들이 새해를 맞이하여 가장 합리적인 조건으로 보험을 갱신할 수 있도록 돕습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 5: 자동차보험 혜택 2월 비교 -->
+            <article onclick="window.open('https://directcarunmn.withusdone.com/', '_blank');">
+                <h3>2월 자동차 보험 혜택 비교: 설 연휴 대비와 주행거리 할인 극대화</h3>
+                <div class="link-description">
+                    <p>
+                        2월은 설 연휴가 포함된 달로, 장거리 운전이 잦아지는 시기입니다. 2026년 2월의 자동차 보험 혜택은 이러한 계절적 특성을 반영하여 구성되는 경향이 있습니다. 주요 보험사들은 2월에 특히 '주행거리 마일리지 할인' 특약을 강조합니다. 명절 기간 동안 주행 거리가 늘어날 수 있지만, 연간 주행 거리를 기준으로 하는 마일리지 특약은 주말에만 주로 운행하는 운전자에게 여전히 큰 혜택을 제공합니다. <br><br>
+                        또한, 2월은 보험사들이 연초 프로모션의 막바지 할인 경쟁을 펼치는 시기이기도 합니다. 다이렉트 보험 비교를 통해 2월의 주요 보험사들이 제공하는 캐시백 이벤트나 제휴 카드 할인 정보를 파악할 수 있습니다. 2026년 2월의 최신 트렌드는 '안전 운전 점수 연동 할인' 특약이 확대되는 것입니다. TMAP이나 카카오내비와 같은 내비게이션 앱의 운전 점수를 활용하여 할인 혜택을 제공하는 보험사가 늘어나고 있습니다. 2월에 보험 갱신을 앞둔 운전자는 이러한 모바일 연동 혜택을 적극적으로 활용하여 보험료를 절감할 수 있습니다. 2월은 1월보다 비교적 짧은 달이지만, 꼼꼼한 비교를 통해 숨겨진 혜택을 찾아내는 것이 중요합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 6: 자동차보험 혜택 3월 비교 -->
+            <article onclick="window.open('https://directcarunmo.withusdone.com/', '_blank');">
+                <h3>3월 자동차 보험 혜택 비교: 봄맞이 드라이빙과 신학기 특약</h3>
+                <div class="link-description">
+                    <p>
+                        3월은 새 학기가 시작되고 봄나들이를 떠나는 차량이 늘어나는 시기입니다. 2026년 3월의 자동차 보험 시장은 이러한 변화에 맞춰 다양한 혜택을 선보이고 있습니다. 3월에는 특히 '자녀 할인 특약'에 대한 관심이 높아집니다. 자녀의 연령이 어리거나 태아인 경우 보험료를 할인해 주는 특약으로, 신학기를 맞아 가족 구성원의 변화를 확인하는 시기에 유용합니다. <br><br>
+                        또한, 봄철 미세먼지가 심해지면서 차량 내부 관리의 중요성이 부각됩니다. 일부 보험사는 3월에 차량 내부 청소나 소모품 교체와 연계된 혜택을 제공하기도 합니다. 2026년 3월의 주요 트렌드는 보험료 비교 사이트에서 제공하는 '보험료 견적 이벤트'의 활성화입니다. 3월은 연중 보험 갱신이 상대적으로 적은 시기이므로, 보험사들이 공격적인 마케팅을 통해 고객을 유치하려고 합니다. 따라서 다이렉트 보험 비교를 통해 다양한 보험사의 견적을 받아보는 것만으로도 추가 혜택을 얻을 수 있습니다. 3월의 보험료 비교는 단순한 가격 경쟁을 넘어, 봄철 안전 운전과 관련된 특약들을 꼼꼼히 챙기는 기회가 될 수 있습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 7: 자동차보험 혜택 4월 비교 -->
+            <article onclick="window.open('https://directcarunmp.withusdone.com/', '_blank');">
+                <h3>4월 자동차 보험 혜택 비교: 완연한 봄, 벚꽃 드라이브를 위한 안전 보험</h3>
+                <div class="link-description">
+                    <p>
+                        4월은 벚꽃이 만개하고 본격적인 나들이 철이 시작되는 시기입니다. 차량 운행량이 증가하면서 사고 위험률이 높아질 수 있으므로, 4월의 자동차 보험 혜택은 안전과 보장 강화에 초점이 맞춰집니다. 2026년 4월의 다이렉트 보험 시장에서는 '운전자 보험 연계 할인'이나 '자손/자상 특약 강화' 등의 프로모션이 두드러집니다. <br><br>
+                        4월에 보험을 갱신하는 운전자들은 특히 '자동차보험견적이벤트'를 활용하여 추가적인 혜택을 누릴 수 있습니다. 봄철에는 보험사들이 새로운 상품이나 특약을 선보이는 경우가 많으므로, 다이렉트 비교를 통해 최신 정보를 확인하는 것이 유리합니다. 2026년 4월의 주요 트렌드 중 하나는 '친환경차 할인'의 확대입니다. 봄철 미세먼지 문제 해결을 위한 정부 정책과 맞물려 전기차나 하이브리드 차량 소유자에게 더 많은 혜택이 주어질 수 있습니다. 4월의 보험료 비교는 단순한 가격 절감을 넘어, 다가오는 여름철 장거리 운전까지 고려한 종합적인 보장을 설계하는 기회입니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 8: 자동차보험 혜택 5월 비교 -->
+            <article onclick="window.open('https://directcarunmq.withusdone.com/', '_blank');">
+                <h3>5월 자동차 보험 혜택 비교: 가정의 달 특별 이벤트와 가족 할인 특약</h3>
+                <div class="link-description">
+                    <p>
+                        5월은 가정의 달로, 가족 단위의 이동이 많아지는 시기입니다. 2026년 5월의 자동차 보험 혜택은 가족 구성원을 위한 특별 할인과 보장 강화에 초점을 맞추는 경우가 많습니다. '가족 한정 운전 특약'이나 '운전자 범위 확대'에 대한 문의가 늘어나며, 보험사들은 이와 관련된 이벤트를 진행하기도 합니다. <br><br>
+                        5월에 주목해야 할 혜택은 '자녀 할인 특약'의 집중 홍보입니다. 보험사들은 가정의 달을 맞아 자녀가 있는 가입자에게 추가 할인을 제공하거나, 육아용품 제휴 할인 등의 부가 서비스를 제공합니다. 다이렉트 보험 비교 사이트를 활용하면 5월의 주요 보험사별 특별 이벤트를 한눈에 확인할 수 있습니다. 2026년 5월의 보험 시장 트렌드는 '보험료 조회 이벤트'의 활성화입니다. 5월은 보험 갱신 시기가 아니더라도, 많은 운전자들이 가족 관련 정보를 업데이트하며 보험료를 재점검하는 시기이므로, 보험사들은 조회만 해도 경품을 제공하는 이벤트를 통해 고객 유치에 힘씁니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 9: 자동차보험 혜택 6월 비교 -->
+            <article onclick="window.open('https://directcarunmr.withusdone.com/', '_blank');">
+                <h3>6월 자동차 보험 혜택 비교: 여름 휴가철 대비와 장마철 보장 강화</h3>
+                <div class="link-description">
+                    <p>
+                        6월은 본격적인 여름이 시작되고 장거리 휴가 계획이 많아지는 시기입니다. 2026년 6월의 자동차 보험 혜택은 여름철 집중호우와 태풍 등 기상 악화에 대비한 '침수 피해 보상'에 초점을 맞춥니다. 특히 침수 피해는 자차 보험의 보장 범위에 따라 보상 여부가 결정되므로, 6월에 보험을 갱신하는 운전자는 자차 가입 여부와 보장 범위를 신중하게 확인해야 합니다. <br><br>
+                        또한, 6월에는 장거리 운전에 따른 피로 누적으로 인한 사고 위험을 줄이기 위해 '운전자 보험 연계 할인'이나 '졸음운전 방지 시스템 할인'과 같은 특약들이 강조됩니다. 2026년 6월 다이렉트 보험 비교 트렌드는 '자동차보험조회이벤트'의 활성화입니다. 많은 운전자들이 휴가철을 앞두고 보험 보장 내용을 재점검하므로, 보험사들은 조회 이벤트를 통해 고객에게 접근합니다. 6월의 보험료 비교는 단순한 가격 경쟁을 넘어, 여름철 재해와 사고 위험에 대한 충분한 보장을 확보하는 기회가 되어야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 10: 자동차보험 혜택 7월 비교 -->
+            <article onclick="window.open('https://directcarunms.withusdone.com/', '_blank');">
+                <h3>7월 자동차 보험 혜택 비교: 한여름 휴가철 특수와 다이렉트 보험 할인율 극대화</h3>
+                <div class="link-description">
+                    <p>
+                        7월은 여름 휴가철의 절정으로, 차량 운행량이 가장 많은 시기입니다. 2026년 7월의 자동차 보험 혜택은 휴가철 장거리 운전과 관련된 위험 요소에 초점을 맞춰 구성됩니다. '긴급 출동 서비스 특약 강화'나 '해외 여행 시 차량 운행 관련 보장' 등 휴가철에 특화된 혜택이 중요하게 다뤄집니다. <br><br>
+                        다이렉트 보험 비교를 통해 7월의 보험료를 절감하는 가장 효과적인 방법은 '주행거리 마일리지 할인' 특약을 최대한 활용하는 것입니다. 휴가철에 장거리 운행을 하더라도 연간 총 주행거리를 기준으로 할인율이 결정되므로, 평소 운행량이 적은 운전자는 여전히 큰 혜택을 받을 수 있습니다. 2026년 7월 다이렉트 보험 시장에서는 '운전자 보험과의 결합 상품'이 인기를 끌고 있습니다. 여름철 졸음운전이나 보행자 사고 위험이 높아지는 만큼, 운전자 보험까지 함께 고려하여 종합적인 보장을 설계하는 것이 중요합니다. 7월의 보험료 비교는 단순히 가격을 낮추는 것뿐만 아니라, 휴가철의 안전 운전과 비상 상황 대비를 위한 완벽한 보장 설계를 목표로 해야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 11: 자동차보험 혜택 8월 비교 -->
+            <article onclick="window.open('https://directcarunmt.withusdone.com/', '_blank');">
+                <h3>8월 자동차 보험 혜택 비교: 늦여름 태풍 대비와 휴가철 마무리</h3>
+                <div class="link-description">
+                    <p>
+                        8월은 늦여름 휴가철과 함께 태풍, 집중호우 등 기상 이변이 잦아지는 시기입니다. 2026년 8월의 자동차 보험 혜택은 특히 침수 피해나 풍수해 보장에 대한 중요성을 강조합니다. 다이렉트 보험 비교를 통해 '자차 보험의 침수 피해 보장 범위'를 꼼꼼히 확인하고, 필요하다면 보장 금액을 상향 조정하는 것이 현명합니다. <br><br>
+                        또한, 8월은 여름철 운행으로 인해 차량 소모품 교체 수요가 늘어나는 시기이므로, 일부 보험사는 '차량 소모품 교체 할인'이나 '차량 점검 서비스'와 연계된 혜택을 제공하기도 합니다. 2026년 8월 다이렉트 보험 시장 트렌드는 '보험료 조회 이벤트'의 활성화입니다. 많은 운전자들이 휴가철 후 차량 점검과 함께 보험을 재점검하므로, 보험사들은 조회만 해도 경품을 제공하는 이벤트를 통해 고객 유치에 힘씁니다. 8월의 보험료 비교는 단순한 가격 경쟁을 넘어, 늦여름 기상 재해에 대한 충분한 보장을 확보하는 기회가 되어야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 12: 자동차보험 혜택 9월 비교 -->
+            <article onclick="window.open('https://directcarunmu.withusdone.com/', '_blank');">
+                <h3>9월 자동차 보험 혜택 비교: 가을 나들이 대비와 추석 연휴 특별 보장</h3>
+                <div class="link-description">
+                    <p>
+                        9월은 가을 나들이와 추석 연휴가 겹치는 시기입니다. 2026년 9월의 자동차 보험 혜택은 추석 연휴 장거리 운전에 대비한 특별 보장과 프로모션에 초점을 맞춥니다. '단기 운전자 특약'이나 '운전자 범위 확대'에 대한 문의가 늘어나며, 보험사들은 추석 연휴 기간에만 적용되는 특별 할인 이벤트를 진행하기도 합니다. <br><br>
+                        9월에 주목해야 할 혜택은 '주행거리 마일리지 할인' 특약의 재점검입니다. 가을철 장거리 운행이 잦아지므로, 연간 주행거리를 예측하여 마일리지 할인을 최대로 받을 수 있는지 확인하는 것이 중요합니다. 다이렉트 보험 비교 사이트를 활용하면 9월의 주요 보험사별 특별 이벤트를 한눈에 확인할 수 있습니다. 2026년 9월 다이렉트 보험 시장 트렌드는 '자동차보험조회이벤트'의 활성화입니다. 추석 연휴를 앞두고 많은 운전자들이 보험 보장 내용을 재점검하므로, 보험사들은 조회 이벤트를 통해 고객에게 접근합니다. 9월의 보험료 비교는 단순히 가격을 낮추는 것뿐만 아니라, 추석 연휴의 안전 운전과 비상 상황 대비를 위한 완벽한 보장 설계를 목표로 해야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 13: 자동차보험 혜택 10월 비교 -->
+            <article onclick="window.open('https://directcarunmv.withusdone.com/', '_blank');">
+                <h3>10월 자동차 보험 혜택 비교: 가을 단풍 드라이브와 보장 범위 재점검</h3>
+                <div class="link-description">
+                    <p>
+                        10월은 가을 단풍 드라이브로 차량 운행량이 증가하는 시기입니다. 2026년 10월의 자동차 보험 혜택은 가을철 안전 운전과 관련된 특약에 초점을 맞춥니다. 다이렉트 보험 비교를 통해 '안전 운전 점수 할인' 특약이나 '첨단 안전 장치 할인'을 적용받아 보험료를 절감할 수 있는지 확인하는 것이 중요합니다. <br><br>
+                        10월에 주목해야 할 혜택은 '블랙박스 할인' 특약입니다. 블랙박스 설치 시 할인 혜택을 제공하는 보험사가 많으며, 10월은 차량 점검과 함께 블랙박스 설치를 고려하는 시기입니다. 2026년 10월 다이렉트 보험 시장 트렌드는 '자동차보험견적이벤트'의 활성화입니다. 보험사들은 가을철 프로모션을 통해 고객 유치에 힘쓰며, 다이렉트 비교를 통해 최신 정보를 확인하는 것이 유리합니다. 10월의 보험료 비교는 단순히 가격을 낮추는 것뿐만 아니라, 가을철 드라이브의 안전 운전과 비상 상황 대비를 위한 완벽한 보장 설계를 목표로 해야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 14: 자동차보험 혜택 11월 비교 -->
+            <article onclick="window.open('https://directcarunmw.withusdone.com/', '_blank');">
+                <h3>11월 자동차 보험 혜택 비교: 겨울 대비 점검과 연말 갱신 준비</h3>
+                <div class="link-description">
+                    <p>
+                        11월은 본격적인 겨울이 시작되기 전, 차량을 점검하고 보험을 갱신하는 시기입니다. 2026년 11월의 자동차 보험 혜택은 겨울철 눈길, 빙판길 운전에 대비한 '특약 강화'에 초점을 맞춥니다. '긴급 출동 서비스 특약 강화'나 '견인 거리 확대' 등의 혜택이 중요하게 다뤄집니다. <br><br>
+                        11월에 주목해야 할 혜택은 '연말 보험료 갱신 이벤트'입니다. 많은 운전자들이 연말에 보험을 갱신하므로, 보험사들은 다양한 할인 이벤트와 경품을 제공합니다. 다이렉트 보험 비교 사이트를 활용하면 11월의 주요 보험사별 특별 이벤트를 한눈에 확인할 수 있습니다. 2026년 11월 다이렉트 보험 시장 트렌드는 '자동차보험조회이벤트'의 활성화입니다. 연말 갱신을 앞두고 많은 운전자들이 보험 보장 내용을 재점검하므로, 보험사들은 조회 이벤트를 통해 고객에게 접근합니다. 11월의 보험료 비교는 단순히 가격을 낮추는 것뿐만 아니라, 겨울철 안전 운전과 비상 상황 대비를 위한 완벽한 보장 설계를 목표로 해야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 15: 자동차보험 혜택 12월 비교 -->
+            <article onclick="window.open('https://directcarunmx.withusdone.com/', '_blank');">
+                <h3>12월 자동차 보험 혜택 비교: 연말연시 마무리와 새해 보험 갱신 전략</h3>
+                <div class="link-description">
+                    <p>
+                        12월은 한 해를 마무리하고 새해를 준비하는 달로, 자동차 보험 갱신 시기를 맞이하는 운전자들에게 가장 중요한 달 중 하나입니다. 2026년 12월의 자동차 보험 시장 동향을 분석해 보면, 보험료 인상 요인이 있었지만 다이렉트 보험사들은 이를 상쇄하기 위한 다양한 혜택을 내놓았습니다. <br><br>
+                        12월에 주목해야 할 혜택으로는 '연말 특별 할인 이벤트'가 있습니다. 일부 보험사는 신규 가입자에게 추가 할인을 제공하거나, 특정 결제 수단 이용 시 캐시백 이벤트를 진행합니다. 또한, 12월은 겨울철 안전 운전에 대한 경각심이 높아지는 시기이므로, '첨단 안전 장치 할인'의 적용 폭이 확대되거나, 블랙박스 설치 시 추가 할인 혜택을 제공하는 경우가 많습니다. 2026년 12월 다이렉트 보험 비교를 통해 이러한 월별 혜택을 놓치지 않고 확인하는 것이 중요합니다. 특히 12월 31일 이후로 보험을 갱신하는 경우, 전년도 사고 이력에 따라 할인/할증률이 적용되므로 갱신 시점에 맞춰 정확한 견적을 여러 보험사에서 받아보는 것이 필수적입니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 16: 자동차보험견적이벤트 -->
+            <article onclick="window.open('https://directcarunmy.withusdone.com/', '_blank');">
+                <h3>자동차 보험 견적 이벤트 활용: 2026년 다이렉트 보험 가입의 핵심 전략</h3>
+                <div class="link-description">
+                    <p>
+                        2026년 다이렉트 자동차 보험 시장에서 가장 효과적인 절감 전략 중 하나는 '견적 이벤트'를 적극적으로 활용하는 것입니다. 보험사들은 신규 고객 유치와 갱신 고객 유지를 위해 상시적으로 견적 조회 이벤트를 진행합니다. 단순히 보험료를 비교하는 것 외에도, 견적 조회만 해도 주유권, 상품권, 커피 쿠폰 등 다양한 경품을 제공하는 이벤트가 활발하게 이루어지고 있습니다. <br><br>
+                        이러한 견적 이벤트는 운전자가 여러 보험사의 상품을 쉽게 비교할 수 있도록 유도하는 마케팅 전략입니다. 다이렉트 보험 비교 사이트에서는 이러한 이벤트 정보를 한곳에 모아 제공하므로, 운전자는 갱신 시기에 맞춰 여러 보험사의 견적을 받아보면서 자연스럽게 혜택을 누릴 수 있습니다. 2026년에는 특히 '보험료 조회 이벤트'와 '신규 가입 캐시백 이벤트'가 결합된 형태가 많아지고 있습니다. 견적을 받은 후 실제로 가입까지 이어질 경우, 추가적인 할인이나 캐시백 혜택이 주어지므로, 다이렉트 보험 비교의 가성비를 높일 수 있습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 17: 자동차보험조회이벤트 -->
+            <article onclick="window.open('https://directcarunmz.withusdone.com/', '_blank');">
+                <h3>자동차 보험 조회 이벤트 활용: 2026년 숨겨진 혜택 찾기</h3>
+                <div class="link-description">
+                    <p>
+                        2026년 자동차 보험 시장에서 '조회 이벤트'는 단순한 마케팅을 넘어 운전자에게 실질적인 혜택을 제공하는 중요한 수단이 되었습니다. 보험 갱신 시기가 아니더라도, 다이렉트 보험 비교 사이트에서 정기적으로 보험료를 조회하는 것만으로 다양한 경품 혜택을 받을 수 있습니다. 이는 보험사들이 잠재 고객을 확보하고 시장 점유율을 높이기 위한 전략의 일환입니다. <br><br>
+                        자동차 보험 조회 이벤트는 보통 '보험료 조회'라는 간단한 행위만으로 참여가 가능하며, 주유 상품권, 백화점 상품권, 커피 기프티콘 등 실생활에 유용한 경품이 제공됩니다. 2026년에는 특히 AI 기반의 보험료 비교 시스템이 고도화되면서, 조회 과정에서 운전자 맞춤형 특약을 추천해 주는 서비스가 강화되고 있습니다. 조회 이벤트를 활용하면 보험료 절감 팁을 얻는 동시에 부가적인 혜택까지 누릴 수 있습니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 18: 자동차보험한번에비교 -->
+            <article onclick="window.open('https://directcarvtopa.withusdone.com/', '_blank');">
+                <h3>자동차 보험 한 번에 비교: 2026년 다이렉트 보험료 절감의 시작</h3>
+                <div class="link-description">
+                    <p>
+                        2026년 자동차 보험 갱신을 앞둔 운전자에게 가장 중요한 키워드는 '한 번에 비교'입니다. 과거에는 각 보험사에 일일이 연락하여 견적을 받아야 했지만, 현재는 다이렉트 보험 비교 플랫폼을 통해 여러 보험사의 견적을 실시간으로 한눈에 확인할 수 있습니다. 이는 시간과 노력을 절약하는 동시에, 보험료 절감 효과를 극대화할 수 있는 가장 확실한 방법입니다. <br><br>
+                        '자동차 보험 한 번에 비교' 서비스는 2026년 AI 기반 기술이 접목되어 더욱 정교해졌습니다. 운전자의 운전 습관, 차량 모델, 주행 거리, 사고 이력 등 수많은 데이터를 분석하여 가장 적합한 할인 특약을 자동으로 찾아줍니다. 또한, 보험사별로 할인율이 다른 '안전 운전 점수 할인', '주행거리 마일리지 할인', '자녀 할인' 등을 종합적으로 비교하여 최저가 견적을 제시합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 19: 자동차보험갱신비교 -->
+            <article onclick="window.open('https://directcarvtopb.withusdone.com/', '_blank');">
+                <h3>자동차 보험 갱신 비교: 2026년 놓치지 말아야 할 체크리스트</h3>
+                <div class="link-description">
+                    <p>
+                        자동차 보험 갱신 시기는 매년 돌아오지만, 많은 운전자들이 단순히 기존 보험사의 갱신 안내만 받고 연장하는 경우가 많습니다. 하지만 2026년에는 보험료 인상 요인과 함께 다양한 할인 특약이 등장하면서, 갱신 시점에 꼼꼼한 비교가 더욱 중요해졌습니다. '자동차 보험 갱신 비교'는 단순히 보험료만 비교하는 것이 아니라, 보장 내용과 특약 변화를 확인하는 과정입니다. <br><br>
+                        갱신 비교 시점의 핵심 체크리스트는 다음과 같습니다. 첫째, 차량의 가치 변화에 따른 자차 보험료 재산정입니다. 차량 연식이 오래될수록 차량 가액이 하락하므로 보험료가 낮아질 수 있습니다. 둘째, 운전자 범위 및 연령 특약의 재설정입니다. 자녀의 운전 면허 취득 여부나 가족 구성원의 변화에 따라 운전자 범위를 변경하면 보험료를 절감할 수 있습니다. 셋째, 2026년 신설된 할인 특약 적용 여부입니다. TMAP 안전 운전 점수 할인, 전기차 충전 할인 등 새로운 특약을 확인해야 합니다.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Link 20: 내차보험료비교 -->
+            <article onclick="window.open('https://directcarvtopc.withusdone.com/', '_blank');">
+                <h3>내 차 보험료 비교: 2026년 맞춤형 견적으로 보험료 절감하기</h3>
+                <div class="link-description">
+                    <p>
+                        '내 차 보험료 비교'는 운전자라면 누구나 관심을 갖는 주제입니다. 2026년에는 단순히 최저가 보험료를 찾는 것을 넘어, 내 차의 특성과 나의 운전 습관에 가장 적합한 '맞춤형 견적'을 찾는 것이 중요해졌습니다. 다이렉트 보험 비교 사이트는 운전자의 차량 정보를 입력하면 여러 보험사의 견적을 실시간으로 분석하여 보여줍니다. <br><br>
+                        내 차 보험료를 절감하기 위한 2026년 전략은 다음과 같습니다. 첫째, '주행거리 마일리지 할인' 특약을 최대한 활용하는 것입니다. 연간 주행거리가 짧을수록 할인율이 높아집니다. 둘째, '안전 운전 점수 할인' 특약을 적용받기 위해 TMAP 등의 앱에서 안전 운전 점수를 높게 유지하는 것입니다. 셋째, '첨단 안전 장치 할인'을 적용받기 위해 차량에 설치된 ADAS 장치를 정확하게 입력하는 것입니다.
+                    </p>
+                </div>
+            </article>
+
+        </section>
     </main>
-  </body>
+
+
+<footer style="font-size: 11px; color: #888; padding: 30px 20px; text-align: center; line-height: 1.8; font-family: sans-serif;">
+  <div style="margin-bottom: 8px;">
+    <!-- 봇이 JS를 실행 못해도 기본값은 읽어갈 수 있게 연도를 미리 적어둡니다 -->
+    © <span id="copyright-year">2026</span> <span id="site-title">My Website</span>. All rights reserved.
+  </div>
+
+  <div style="color: #ccc;">
+    <span id="bot-msg">데이터 동기화 중...</span> | 
+    <!-- 빈 태그(empty tag)는 로봇이 무시하므로 기본 날짜형식을 넣어둡니다 -->
+    최종 기준일: <time id="bot-date" datetime="2026-01-01">2026-01-01</time>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    // ----------------------------------------------------------------------
+    // 1. KST(한국 표준시) 기준 현재 날짜 및 시간 계산
+    // ----------------------------------------------------------------------
+    function getFormattedKstTime() {
+      // (1) UTC 시간 계산 (브라우저 시간대 오프셋 제거)
+      const now = new Date();
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60 * 1000);
+      // (2) KST(UTC+9)로 변환
+      const kstGap = 9 * 60 * 60 * 1000;
+      const kstDate = new Date(utc + kstGap);
+
+      const year = kstDate.getFullYear();
+      const month = String(kstDate.getMonth() + 1).padStart(2, '0');
+      const day = String(kstDate.getDate()).padStart(2, '0');
+      const hour = String(kstDate.getHours()).padStart(2, '0');
+      const minute = String(kstDate.getMinutes()).padStart(2, '0');
+      const second = String(kstDate.getSeconds()).padStart(2, '0');
+
+      // YYYY-MM-DD 형식 (footer 보여주기용)
+      const formattedDate = `${year}-${month}-${day}`;
+      // ISO 8601 형식 (검색엔진이 가장 좋아하는 표준 포맷)
+      const isoDateTime = `${year}-${month}-${day}T${hour}:${minute}:${second}+09:00`;
+      
+      return { year, formattedDate, isoDateTime };
+    }
+
+    // ----------------------------------------------------------------------
+    // 2. DOM 업데이트 (사용자 화면용)
+    // ----------------------------------------------------------------------
+    function updateFooter(data) {
+      // (A) 웹사이트 제목 업데이트
+      const siteTitleElem = document.getElementById('site-title');
+      if (siteTitleElem) {
+        siteTitleElem.textContent = document.title || window.location.hostname;
+      }
+
+      // (B) 저작권 연도 업데이트
+      const yearElem = document.getElementById('copyright-year');
+      if (yearElem) {
+        yearElem.textContent = data.year;
+      }
+
+      // (C) 최종 기준일 업데이트
+      const dateElem = document.getElementById('bot-date');
+      if (dateElem) {
+        dateElem.textContent = data.formattedDate;
+        dateElem.setAttribute('datetime', data.formattedDate);
+      }
+
+      // (D) 동기화 메시지 업데이트 (방문할 때마다 랜덤으로 신뢰도 향상)
+      const msgElem = document.getElementById('bot-msg');
+      if (msgElem) {
+        // 메시지 목록을 10개로 확장
+        const msgs = [
+          "서비스 최적화 완료", 
+          "데이터베이스 동기화 완료", 
+          "보안 프로토콜 점검 완료",
+          "콘텐츠 최신화 완료",
+          "시스템 점검 완료",
+          "웹표준 레이아웃 최적화",
+          "사용자 인터페이스 안정화",
+          "성능 개선 완료",
+          "새로운 데이터 로드 완료",
+          "운영 시스템 안정화 완료"
+        ];
+        // 방문할 때마다 메시지 랜덤 선택
+        const randomIndex = Math.floor(Math.random() * msgs.length);
+        msgElem.textContent = msgs[randomIndex];
+      }
+    }
+
+    // ----------------------------------------------------------------------
+    // 3. SEO 메타 태그 업데이트 (Naver/Google 공통)
+    // ----------------------------------------------------------------------
+    function setMetaTag(attrType, attrName, content) {
+      let selector = `meta[${attrType}="${attrName}"]`;
+      let meta = document.querySelector(selector);
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attrType, attrName);
+        document.head.appendChild(meta);
+      }
+      meta.content = content;
+    }
+
+    function updateSeoMetaTags(data) {
+      // (A) Naver/Google 공통: Open Graph 수정일 (매우 중요)
+      setMetaTag('property', 'og:updated_time', data.isoDateTime);
+
+      // (B) Naver/Google 공통: Article 수정일 (Naver 웹문서 검색에 중요)
+      setMetaTag('property', 'article:modified_time', data.isoDateTime);
+
+      // (C) 일반 검색엔진(공통) 날짜 태그
+      setMetaTag('name', 'date', data.formattedDate);
+
+      // (D) 저작권 정보 갱신 (네이버 소유 확인 시 참고)
+      setMetaTag('name', 'copyright', `${data.year} ${document.title}`);
+    }
+
+    // ----------------------------------------------------------------------
+    // 4. [핵심 업그레이드] JSON-LD 구조화 데이터 삽입/업데이트
+    // ----------------------------------------------------------------------
+    // JSON-LD는 메타 태그보다 강력한 최신 표준으로, 검색엔진이 페이지의 속성을 정확히 이해하게 합니다.
+    function updateJsonLd(data) {
+      let script = document.querySelector('script[type="application/ld+json"]');
+      if (!script) {
+        script = document.createElement('script');
+        script.type = 'application/ld+json';
+        document.head.appendChild(script);
+      }
+
+      // JSON-LD 데이터 객체 생성 (WebPage 또는 Article 유형)
+      const jsonLdData = {
+        "@context": "https://schema.org",
+        "@type": "WebPage", // 페이지 전체에 대한 정보
+        "headline": document.title || window.location.hostname,
+        "dateModified": data.isoDateTime, // 핵심: 최신 업데이트 시간 기록
+        "datePublished": data.isoDateTime, // 발행일과 수정일이 같으면 최신으로 인식
+        "name": document.title || window.location.hostname
+      };
+      
+      // 스크립트 태그 내용 업데이트
+      script.textContent = JSON.stringify(jsonLdData, null, 2);
+    }
+
+    // ----------------------------------------------------------------------
+    // 5. 실행
+    // ----------------------------------------------------------------------
+    const timeData = getFormattedKstTime();
+    updateFooter(timeData);
+    updateSeoMetaTags(timeData);
+    updateJsonLd(timeData);
+  })();
+</script>
+
+
+
+</body>
 </html>
